@@ -1,10 +1,6 @@
 import java.util.ArrayList;
 import java.util.List;
-import crewvia.enums.EmploymentStatus;
-import crewvia.manager.StaffManager;
-import crewvia.model.CabinSupervisor;
-import crewvia.model.FlightAttendant;
-import crewvia.model.Pilot;
+
 
 public class Main {
 

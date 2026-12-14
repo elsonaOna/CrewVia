@@ -1,7 +1,5 @@
 import java.util.ArrayList;
 import java.util.List;
-import crewvia.enums.Department;
-import crewvia.model.Employee;
 
 public class StaffManager {
 

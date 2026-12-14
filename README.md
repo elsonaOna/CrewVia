@@ -1,5 +1,7 @@
 # CrewVia
 JAVA OOP PROJECT
+# CrewVia
+JAVA OOP PROJECT
 <div align="center">
 
 <h1>✈️ CrewVia</h1>
@@ -8,7 +10,7 @@ JAVA OOP PROJECT
 
 ![Java](https://img.shields.io/badge/Java-17%2B-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 ![Paradigm](https://img.shields.io/badge/Paradigm-Object--Oriented-0F766E?style=flat-square)
-![IDE](https://img.shields.io/badge/IDE-Eclipse-2C2255?style=flat-square&logo=eclipseide&logoColor=white)
+![IDE](https://img.shields.io/badge/IDE-VS%20Code-007ACC?style=flat-square)
 ![Interface](https://img.shields.io/badge/Interface-Console-183B56?style=flat-square)
 ![Sprint](https://img.shields.io/badge/Sprint-01-0D9488?style=flat-square)
 
@@ -91,15 +93,22 @@ flowchart TD
 
 ### Launch CrewVia
 
-**Recommended:** Java 17 or later, Eclipse IDE.
+**Recommended:** JDK 17 or later, Visual Studio Code (VS Code), and the **Extension Pack for Java** by Microsoft.
 
 ```bash
 git clone https://github.com/elsonaOna/CrewVia.git
+cd CrewVia
+code .
 ```
 
-1. Open or import the cloned Java project in Eclipse.
-2. Select `crewvia.app.Main`.
-3. Run it as a **Java Application**.
+1. Install [Visual Studio Code](https://code.visualstudio.com/) and JDK 17 or later.
+2. In VS Code, open Extensions (`Ctrl+Shift+X`) and install the **Extension Pack for Java** by Microsoft.
+3. Open the cloned `CrewVia` project folder using **File > Open Folder** if it is not already open.
+4. Locate `Main.java` in the `crewvia.app` package.
+5. Click **Run** above the `main()` method or select **Run > Run Without Debugging** (`Ctrl+F5`).
+6. Use the integrated terminal to interact with the application menu.
+
+If the `code` command is unavailable, simply open the project folder manually in VS Code.
 
 No external libraries or database are required for the current console implementation. Employee records are stored in memory for the duration of the program.
 

@@ -1,5 +1,3 @@
-package crewvia.model;
-
 
 public class FlightAttendant extends CabinCrew {
 

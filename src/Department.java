@@ -1,6 +1,3 @@
-package crewvia.enums;
-
-
 public enum Department {
 
     FLIGHT_OPERATIONS("Flight Operations"),

@@ -1,7 +1,3 @@
-package crewvia.model;
-
-import crewvia.enums.Department;
-import crewvia.enums.EmploymentStatus;
 import java.util.ArrayList;
 import java.util.List;
 

@@ -54,45 +54,9 @@ The six role-specific action methods return simulation messages and require an *
 
 ### Class architecture
 
-```mermaid
-classDiagram
-    direction TB
-    class Employee {
-        <<abstract>>
-        +displayRoleDetails() String
-    }
-    class CabinCrew {
-        <<abstract>>
-        +displayRoleDetails() String
-    }
-    class Pilot {
-        +flyAircraft() String
-        +performPreFlightCheck() String
-    }
-    class FlightAttendant {
-        +servePassengers() String
-        +assistPassengers() String
-    }
-    class CabinSupervisor {
-        +conductBriefing() String
-        +assignCrewTasks() String
-    }
-    class StaffManager {
-        +addEmployee(employee) boolean
-        +findById(id) Employee
-        +removeEmployee(id) boolean
-        +getEmployeeCount() int
-    }
-    class StaffConsole {
-        +run() void
-    }
-    Employee <|-- Pilot
-    Employee <|-- CabinCrew
-    CabinCrew <|-- FlightAttendant
-    CabinCrew <|-- CabinSupervisor
-    StaffManager "1" --> "0..*" Employee : manages
-    StaffConsole --> StaffManager : uses
-```
+<div align="center">
+  <img src="assets/CrewVia_UML_Diagram_Vertical_With_Enums.png" alt="CrewVia UML class diagram" width="100%">
+</div>
 
 **Employee** and **CabinCrew** are abstract parent classes. **StaffManager** manages all staff through a single `List<Employee>` backed by an `ArrayList`, while **StaffConsole** handles user input and output.
 

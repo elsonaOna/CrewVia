@@ -1,12 +1,7 @@
 import java.util.List;
 import java.util.Arrays;
 import java.util.Scanner;
-import crewvia.enums.Department;
-import crewvia.manager.StaffManager;
-import crewvia.model.Employee;
-import crewvia.model.Pilot;
-import crewvia.model.FlightAttendant;
-import crewvia.model.CabinSupervisor;
+
 
 /**
  * The console menu. This is the only class that reads input and prints;
